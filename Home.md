@@ -2,8 +2,8 @@ I love wiki~~~😘
 #It's a test to wiki~#
 ##something about 311##
 稍后等我有空再补充说明一下具体每个field的情况，宝宝累了。。。<br \>
-**from 2010 to present:** the size of the data set is 69GB.<br \>
-**去重后的city_street:** 69w条；（已经上传到github上，晗晗请自取）<br \>
+**from 2010 to present:** the size of the data set is 6.5GB.<br \>
+**去重后的city_street:** 41228条；（已经上传到github上，晗晗请自取）<br \>
 **fields:** 52;<br \>
 **content:**<br \>
 Unique Key<br \>
